@@ -67,12 +67,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: jidicula/clang-format-action@v4.18.0
+      - uses: jidicula/clang-format-action@v4.19.0
         with:
           clang-format-version: '22'
           check-path: src
 
-      - uses: jidicula/clang-format-action@v4.18.0
+      - uses: jidicula/clang-format-action@v4.19.0
         with:
           clang-format-version: '22'
           check-path: test
